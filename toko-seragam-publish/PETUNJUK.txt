@@ -1,0 +1,23 @@
+PAKET WEBSITE TOKO SERAGAM SEKOLAH MASTER
+
+ISI:
+- index.html       : halaman website
+- firestore.rules  : aturan akses Firestore
+
+SEBELUM DEPLOY:
+1. Pastikan Firebase Authentication Email/Password aktif.
+2. Pastikan akun admin isaanshori665@gmail.com sudah dibuat di Firebase Authentication.
+3. Buka Firebase Console > Firestore Database > Rules.
+4. Salin isi file firestore.rules ke tab Rules, lalu klik Publish.
+5. Pastikan Cloudinary Upload Preset 'seragam_unsigned' bertipe Unsigned.
+
+PUBLISH KE NETLIFY:
+1. Buka https://app.netlify.com/drop
+2. Seret folder toko-seragam-publish ke area upload.
+3. Tunggu deploy selesai. Netlify akan memberi URL website.
+
+CATATAN:
+- index.html menggunakan Firebase Authentication dan Firestore.
+- Katalog dibaca publik; penulisan dibatasi untuk email admin yang ditentukan dalam rules.
+- Firestore Rules harus dipasang di Firebase Console; mengunggah file rules ke Netlify saja tidak menerapkannya.
+- Cloudinary unsigned preset dapat digunakan dari browser. Untuk keamanan upload yang lebih kuat, batasi preset (format, ukuran, folder) atau gunakan signed upload melalui backend.
